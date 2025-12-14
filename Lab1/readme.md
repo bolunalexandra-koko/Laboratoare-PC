@@ -1,1 +1,1 @@
-Descriere laborator 1
+Tema: Introducere în limbajul de programare C
